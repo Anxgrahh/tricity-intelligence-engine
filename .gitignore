@@ -1,0 +1,10 @@
+# Ignore local data folders
+data/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+venv/
+.env
